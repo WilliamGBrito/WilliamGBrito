@@ -5,20 +5,10 @@ Formado em **Análise e Desenvolvimento de Sistemas**, estou em constante evolu�
 
 ---
 
-## 📊 GitHub Stats
+## Projetos em destaque
 
-<p align="center">
-  <img
-    src="https://github-readme-stats-tau-bay-39.vercel.app/api?username=WilliamGBrito&show_icons=true&include_all_commits=true&theme=dark&hide_border=true&cache_seconds=21600"
-    height="180"
-    alt="GitHub stats"
-  />
-  <img
-    src="https://github-readme-stats-tau-bay-39.vercel.app/api/top-langs/?username=WilliamGBrito&layout=compact&theme=dark&hide_border=true&cache_seconds=21600"
-    height="180"
-    alt="Most used languages"
-  />
-</p>
+- [CleanArchMvc](https://github.com/WilliamGBrito/CleanArchMvc) — projeto .NET com camadas separadas e testes de domínio.
+- [APICatalogo](https://github.com/WilliamGBrito/APICatalogo) — API de catálogo em C# com controllers, modelos e migrações.
 
 ---
 
